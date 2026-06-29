@@ -1,0 +1,31 @@
+version: 2
+
+project_name: roost
+
+before:
+  hooks:
+    - go mod tidy
+
+builds:
+  - env:
+      - CGO_ENABLED=0
+    goos:
+      - linux
+      - darwin
+    goarch:
+      - amd64
+      - arm64
+    main: .
+    binary: roost
+
+archives:
+  - formats: [tar.gz]
+    name_template: "{{ .ProjectName }}-{{ .Os }}-{{ .Arch }}"
+
+release:
+  github:
+    owner: arturcarvalho
+    name: roost
+
+checksum:
+  name_template: "checksums.txt"
