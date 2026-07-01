@@ -14,7 +14,7 @@ CLI that fetches configs from a GitHub repo and installs them on the current mac
 - [x] 8. `--pick` flag for non-interactive use (e.g. from setup-sandbox.sh)
 - [x] 9. Set up goreleaser
 - [x] 10. Write curl-to-binary install.sh
-- [ ] 11. Update debian-sandbox setup-sandbox.sh to use roost
+- [x] 11. Update debian-sandbox setup-sandbox.sh to use roost
 
 ## Repo convention (what roost expects)
 
